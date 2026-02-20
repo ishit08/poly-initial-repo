@@ -1,0 +1,384 @@
+{
+  "session": {
+    "startTime": "2025-12-24T20:45:06.843Z",
+    "endTime": "2025-12-24T21:00:04.646Z",
+    "duration": 898,
+    "marketSlug": "btc-updown-15m-1766609100"
+  },
+  "wallet": {
+    "startingCapital": 5.03,
+    "endingCapital": 5.1,
+    "netChange": 0.07,
+    "netChangePercent": 1.32,
+    "profitable": true
+  },
+  "statistics": {
+    "totalBuyOrders": 7,
+    "executedBuyOrders": 7,
+    "exits": {
+      "limitSells": 6,
+      "stopLosses": 1,
+      "cancelled": 1,
+      "total": 7
+    },
+    "nakedPositions": 0,
+    "totalTrades": 15
+  },
+  "financial": {
+    "totalInvested": 7,
+    "totalProceeds": 7.07,
+    "realizedPNL": 0.07,
+    "unrealizedPNL": 0,
+    "netPNL": 0.07,
+    "roi": 0.95
+  },
+  "trades": [
+    {
+      "id": "trade_337",
+      "timestamp": "2025-12-24T20:46:28.351Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "BUY",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.73,
+      "size": 1.3699,
+      "amount": 1.000027,
+      "orderId": "PAPER_FOK_268",
+      "status": "FILLED",
+      "exitType": null
+    },
+    {
+      "id": "trade_338",
+      "timestamp": "2025-12-24T20:46:28.351Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "SELL",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.75,
+      "size": 1.3699,
+      "amount": 1.027425,
+      "orderId": "PAPER_269",
+      "status": "FILLED",
+      "pairedWith": "trade_337",
+      "exitType": "LIMIT"
+    },
+    {
+      "id": "trade_339",
+      "timestamp": "2025-12-24T20:46:34.762Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "BUY",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.77,
+      "size": 1.2987,
+      "amount": 0.999999,
+      "orderId": "PAPER_FOK_270",
+      "status": "FILLED",
+      "exitType": null
+    },
+    {
+      "id": "trade_340",
+      "timestamp": "2025-12-24T20:46:34.762Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "SELL",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.79,
+      "size": 1.2987,
+      "amount": 1.025973,
+      "orderId": "PAPER_271",
+      "status": "FILLED",
+      "pairedWith": "trade_339",
+      "exitType": "LIMIT"
+    },
+    {
+      "id": "trade_341",
+      "timestamp": "2025-12-24T20:46:40.044Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "BUY",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.8,
+      "size": 1.25,
+      "amount": 1,
+      "orderId": "PAPER_FOK_272",
+      "status": "FILLED",
+      "exitType": null
+    },
+    {
+      "id": "trade_342",
+      "timestamp": "2025-12-24T20:46:40.044Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "SELL",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.82,
+      "size": 1.25,
+      "amount": 1.025,
+      "orderId": "PAPER_273",
+      "status": "FILLED",
+      "pairedWith": "trade_341",
+      "exitType": "LIMIT"
+    },
+    {
+      "id": "trade_343",
+      "timestamp": "2025-12-24T20:46:53.130Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "BUY",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.83,
+      "size": 1.2048,
+      "amount": 0.999984,
+      "orderId": "PAPER_FOK_274",
+      "status": "FILLED",
+      "exitType": null
+    },
+    {
+      "id": "trade_344",
+      "timestamp": "2025-12-24T20:46:53.130Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "SELL",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.85,
+      "size": 1.2048,
+      "amount": 1.02408,
+      "orderId": "PAPER_275",
+      "status": "CANCELLED",
+      "pairedWith": "trade_343",
+      "exitType": "LIMIT"
+    },
+    {
+      "id": "trade_345",
+      "timestamp": "2025-12-24T20:47:07.786Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "SELL",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.76,
+      "size": 1.2048,
+      "amount": 0.9156480000000001,
+      "orderId": "STOP_LOSS_1766609227786",
+      "status": "FILLED",
+      "pairedWith": "trade_343",
+      "exitType": "STOP_LOSS"
+    },
+    {
+      "id": "trade_346",
+      "timestamp": "2025-12-24T20:47:23.082Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "BUY",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.8,
+      "size": 1.25,
+      "amount": 1,
+      "orderId": "PAPER_FOK_276",
+      "status": "FILLED",
+      "exitType": null
+    },
+    {
+      "id": "trade_347",
+      "timestamp": "2025-12-24T20:47:23.082Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "SELL",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.82,
+      "size": 1.25,
+      "amount": 1.025,
+      "orderId": "PAPER_277",
+      "status": "FILLED",
+      "pairedWith": "trade_346",
+      "exitType": "LIMIT"
+    },
+    {
+      "id": "trade_348",
+      "timestamp": "2025-12-24T20:48:49.709Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "BUY",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.84,
+      "size": 1.1905,
+      "amount": 1.00002,
+      "orderId": "PAPER_FOK_278",
+      "status": "FILLED",
+      "exitType": null
+    },
+    {
+      "id": "trade_349",
+      "timestamp": "2025-12-24T20:48:49.709Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "SELL",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.86,
+      "size": 1.1905,
+      "amount": 1.0238299999999998,
+      "orderId": "PAPER_279",
+      "status": "FILLED",
+      "pairedWith": "trade_348",
+      "exitType": "LIMIT"
+    },
+    {
+      "id": "trade_350",
+      "timestamp": "2025-12-24T20:49:02.671Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "BUY",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.85,
+      "size": 1.1765,
+      "amount": 1.0000250000000002,
+      "orderId": "PAPER_FOK_280",
+      "status": "FILLED",
+      "exitType": null
+    },
+    {
+      "id": "trade_351",
+      "timestamp": "2025-12-24T20:49:02.671Z",
+      "marketSlug": "btc-updown-15m-1766609100",
+      "side": "SELL",
+      "tokenId": "23030478349723168986732146607750416464273791396746253100451179407535961559976",
+      "tokenType": "DOWN",
+      "price": 0.87,
+      "size": 1.1765,
+      "amount": 1.023555,
+      "orderId": "PAPER_281",
+      "status": "FILLED",
+      "pairedWith": "trade_350",
+      "exitType": "LIMIT"
+    }
+  ],
+  "completedTrades": [
+    {
+      "buyOrder": {
+        "id": "trade_337",
+        "price": 0.73,
+        "size": 1.3699,
+        "amount": 1.000027,
+        "timestamp": "2025-12-24T20:46:28.351Z"
+      },
+      "sellOrder": {
+        "id": "trade_338",
+        "price": 0.75,
+        "size": 1.3699,
+        "amount": 1.027425,
+        "timestamp": "2025-12-24T20:46:28.351Z"
+      },
+      "pnl": 0.03,
+      "roi": 2.74
+    },
+    {
+      "buyOrder": {
+        "id": "trade_339",
+        "price": 0.77,
+        "size": 1.2987,
+        "amount": 0.999999,
+        "timestamp": "2025-12-24T20:46:34.762Z"
+      },
+      "sellOrder": {
+        "id": "trade_340",
+        "price": 0.79,
+        "size": 1.2987,
+        "amount": 1.025973,
+        "timestamp": "2025-12-24T20:46:34.762Z"
+      },
+      "pnl": 0.03,
+      "roi": 2.6
+    },
+    {
+      "buyOrder": {
+        "id": "trade_341",
+        "price": 0.8,
+        "size": 1.25,
+        "amount": 1,
+        "timestamp": "2025-12-24T20:46:40.044Z"
+      },
+      "sellOrder": {
+        "id": "trade_342",
+        "price": 0.82,
+        "size": 1.25,
+        "amount": 1.025,
+        "timestamp": "2025-12-24T20:46:40.044Z"
+      },
+      "pnl": 0.02,
+      "roi": 2.5
+    },
+    {
+      "buyOrder": {
+        "id": "trade_343",
+        "price": 0.83,
+        "size": 1.2048,
+        "amount": 0.999984,
+        "timestamp": "2025-12-24T20:46:53.130Z"
+      },
+      "sellOrder": {
+        "id": "trade_345",
+        "price": 0.76,
+        "size": 1.2048,
+        "amount": 0.9156480000000001,
+        "timestamp": "2025-12-24T20:47:07.786Z"
+      },
+      "pnl": -0.08,
+      "roi": -8.43
+    },
+    {
+      "buyOrder": {
+        "id": "trade_346",
+        "price": 0.8,
+        "size": 1.25,
+        "amount": 1,
+        "timestamp": "2025-12-24T20:47:23.082Z"
+      },
+      "sellOrder": {
+        "id": "trade_347",
+        "price": 0.82,
+        "size": 1.25,
+        "amount": 1.025,
+        "timestamp": "2025-12-24T20:47:23.082Z"
+      },
+      "pnl": 0.02,
+      "roi": 2.5
+    },
+    {
+      "buyOrder": {
+        "id": "trade_348",
+        "price": 0.84,
+        "size": 1.1905,
+        "amount": 1.00002,
+        "timestamp": "2025-12-24T20:48:49.709Z"
+      },
+      "sellOrder": {
+        "id": "trade_349",
+        "price": 0.86,
+        "size": 1.1905,
+        "amount": 1.0238299999999998,
+        "timestamp": "2025-12-24T20:48:49.709Z"
+      },
+      "pnl": 0.02,
+      "roi": 2.38
+    },
+    {
+      "buyOrder": {
+        "id": "trade_350",
+        "price": 0.85,
+        "size": 1.1765,
+        "amount": 1.0000250000000002,
+        "timestamp": "2025-12-24T20:49:02.671Z"
+      },
+      "sellOrder": {
+        "id": "trade_351",
+        "price": 0.87,
+        "size": 1.1765,
+        "amount": 1.023555,
+        "timestamp": "2025-12-24T20:49:02.671Z"
+      },
+      "pnl": 0.02,
+      "roi": 2.35
+    }
+  ],
+  "nakedPositions": []
+}

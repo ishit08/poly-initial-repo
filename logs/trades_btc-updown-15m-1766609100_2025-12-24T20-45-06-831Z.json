@@ -1,0 +1,38 @@
+{
+  "session": {
+    "startTime": "2025-12-24T20:45:06.831Z",
+    "endTime": "2025-12-24T20:45:06.841Z",
+    "duration": 0,
+    "marketSlug": "unknown"
+  },
+  "wallet": {
+    "startingCapital": 5.03,
+    "endingCapital": 5.03,
+    "netChange": 0,
+    "netChangePercent": 0,
+    "profitable": true
+  },
+  "statistics": {
+    "totalBuyOrders": 0,
+    "executedBuyOrders": 0,
+    "exits": {
+      "limitSells": 0,
+      "stopLosses": 0,
+      "cancelled": 0,
+      "total": 0
+    },
+    "nakedPositions": 0,
+    "totalTrades": 0
+  },
+  "financial": {
+    "totalInvested": 0,
+    "totalProceeds": 0,
+    "realizedPNL": 0,
+    "unrealizedPNL": 0,
+    "netPNL": 0,
+    "roi": 0
+  },
+  "trades": [],
+  "completedTrades": [],
+  "nakedPositions": []
+}
